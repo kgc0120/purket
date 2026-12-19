@@ -10,7 +10,7 @@
 <ul>
     <li>The App is <strong>local-first</strong>. If you use the App without signing in, all budgeting data stays on your device and is not sent anywhere.</li>
     <li>When you sign in with an account, some data is stored on a cloud server to enable <strong>backup, multi-device sync, and pocket sharing</strong>.</li>
-    <li>AI features work <strong>only after you agree</strong>. They send the sentence you type and the names of your pockets, categories and wallets to OpenAI.</li>
+    <li>AI features work <strong>only after you agree</strong>. They send the sentence you type, today’s date and weekday, and the names of your pockets, categories and wallets to OpenAI.</li>
     <li>To improve the App, we collect <strong>usage data</strong> that contains no amounts, memos or names. You can turn it off in Settings.</li>
     <li>The App does not use advertising identifiers (IDFA) and does not track users across apps or websites.</li>
 </ul>
@@ -28,7 +28,7 @@
     <li><strong>Account information</strong>
         <ul>
             <li>Email address, password (stored as a one-way hash), user unique identifier</li>
-            <li>Nickname (optional, shown to members of a shared pocket)</li>
+            <li>Nickname (entered at sign-up, shown to members of a shared pocket)</li>
             <li>Authentication metadata such as account creation and last sign-in timestamps</li>
         </ul>
     </li>
@@ -38,7 +38,8 @@
 
 <h3>2-3. When you use AI features (after signing in and agreeing)</h3>
 <ul>
-    <li>The sentence you type, the names of your pockets, categories and wallets, and your daily usage count</li>
+    <li>Sent to the AI provider: the sentence you type, today’s date and weekday, and the names of your pockets, categories and wallets</li>
+    <li>Stored on Purket’s server: your daily usage count</li>
     <li>Past entries and your email are not sent to the AI provider. Everything else works without agreeing.</li>
 </ul>
 
@@ -63,7 +64,7 @@
 <p>The App relies on the following services for authentication, cloud storage, AI features and app updates:</p>
 <ul>
     <li><strong>Supabase</strong> — Account authentication and cloud database hosting. The account, budget, and sharing data and usage data described above are stored here. Access is restricted so that only you and users you have explicitly shared with can access the data.</li>
-    <li><strong>OpenAI</strong> (US) — When you agree to and use AI features, it processes the sentence you type and the names of your pockets, categories and wallets. It may keep them for up to 30 days to prevent abuse and does not use them to train models.</li>
+    <li><strong>OpenAI</strong> (US) — When you agree to and use AI features, it processes the sentence you type, today’s date and weekday, and the names of your pockets, categories and wallets. It may keep them for up to 30 days to prevent abuse and does not use them to train models.</li>
     <li><strong>Expo</strong> (US) — Delivers app updates and may process connection data such as IP address and app version.</li>
 </ul>
 <p>We do not sell your personal data or share it with any third party other than the sub-processors above.</p>
@@ -82,13 +83,13 @@
 <h2>7. Data Retention & Deletion</h2>
 <ul>
     <li>Locally stored data is removed when you uninstall the App.</li>
-    <li>When you delete your account, the account and all budget/sharing data associated with it are removed from the server.</li>
+    <li>When you delete your account in Settings &gt; Account &gt; Delete Account, the account and all budget and sharing data associated with it are removed from the server right away. This cannot be undone. Your own entries are moved to the device you are using and stay there until you uninstall the App.</li>
     <li>Usage data is kept for 12 months. Turning it off in Settings immediately deletes any data not yet sent. To delete data already sent, email us the usage data ID shown in Settings &gt; About.</li>
     <li>Depending on your OS/iCloud backup settings, app data may be backed up by Apple; the developer cannot access your backups.</li>
 </ul>
 
 <h2>8. Your Rights</h2>
-<p>You can view, modify, and delete your data in the App at any time. To request account deletion or exercise any right to access, correction, deletion, or objection to processing, contact us at the address below.</p>
+<p>You can view, modify, and delete your data in the App at any time. You can delete your account yourself in <strong>Settings &gt; Account &gt; Delete Account</strong>. For any access, correction, deletion, or objection request you cannot complete in the App, contact us at the address below.</p>
 
 <h2>9. Children’s Privacy</h2>
 <p>The App is not directed to children under 13 and does not knowingly collect or store children’s personal information.</p>
@@ -101,7 +102,7 @@
 </ul>
 
 <h2>11. Contact</h2>
-<p>For privacy or account inquiries (including account deletion requests): <a href="mailto:azedaum22@gmail.com">azedaum22@gmail.com</a></p>
+<p>For privacy or account inquiries (including when you cannot delete your account in the App): <a href="mailto:azedaum22@gmail.com">azedaum22@gmail.com</a></p>
 
 <h2>12. Changes</h2>
 <p>We may update this policy due to legal or feature changes. The latest version will always be available on this page.</p>
