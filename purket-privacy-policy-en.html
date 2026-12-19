@@ -3,13 +3,15 @@
 <title>Privacy Policy</title>
 <style>body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6;padding:24px;max-width:900px;margin:auto}h1,h2{margin-top:1.6em}code,pre{background:#f6f8fa;padding:.2em .4em;border-radius:6px}.muted{color:#666;font-size:14px}</style>
 </head><body>
-<h1>Purket Privacy Policy</h1><p class="muted">Effective date: 2026-07-27</p>
+<h1>Purket Privacy Policy</h1><p class="muted">Effective date: 2026-12-19</p>
 <p>This policy explains what personal data the Purket app (“the App”) collects, how it is used, where it is stored, and with whom it is shared.</p>
 
 <h2>1. Summary</h2>
 <ul>
     <li>The App is <strong>local-first</strong>. If you use the App without signing in, all budgeting data stays on your device and is not sent anywhere.</li>
     <li>When you sign in with an account, some data is stored on a cloud server to enable <strong>backup, multi-device sync, and pocket sharing</strong>.</li>
+    <li>AI features work <strong>only after you agree</strong>. They send the sentence you type and the names of your pockets, categories and wallets to OpenAI.</li>
+    <li>To improve the App, we collect <strong>usage data</strong> that contains no amounts, memos or names. You can turn it off in Settings.</li>
     <li>The App does not use advertising identifiers (IDFA) and does not track users across apps or websites.</li>
 </ul>
 
@@ -34,23 +36,40 @@
     <li><strong>When you use sharing</strong>: information about the shared pocket, owner and participant identifiers, permission (read/write), share invitation link details and expiration timestamps.</li>
 </ul>
 
+<h3>2-3. When you use AI features (after signing in and agreeing)</h3>
+<ul>
+    <li>The sentence you type, the names of your pockets, categories and wallets, and your daily usage count</li>
+    <li>Past entries and your email are not sent to the AI provider. Everything else works without agreeing.</li>
+</ul>
+
+<h3>2-4. Usage data (including when you are not signed in)</h3>
+<ul>
+    <li>A random install ID, feature usage (app opens, how entries are saved, AI, login and invitation results), time of use, app version, operating system, language, and whether you are signed in</li>
+    <li>It never includes amounts, memos, pocket names, sentences typed to AI, your email, or your user identifier.</li>
+    <li><strong>To turn it off</strong>: Settings &gt; About &gt; Share usage data</li>
+</ul>
+
 <h2>3. Purpose of Processing</h2>
 <ul>
     <li>Account authentication and session management</li>
     <li>Cloud backup of your data and synchronization across your devices</li>
     <li>Issuing share invitation links and allowing invited participants to view/record data in a shared pocket</li>
+    <li>Filling in entries and understanding questions with AI, and limiting daily usage</li>
+    <li>Improving the App through feature usage statistics</li>
     <li>Maintaining service reliability and handling errors</li>
 </ul>
 
 <h2>4. Sub-processors (Third Parties)</h2>
-<p>The App relies on the following service for authentication and cloud storage:</p>
+<p>The App relies on the following services for authentication, cloud storage, AI features and app updates:</p>
 <ul>
-    <li><strong>Supabase</strong> — Account authentication and cloud database hosting. The account, budget, and sharing data described above are stored here. Access is restricted so that only you and users you have explicitly shared with can access the data.</li>
+    <li><strong>Supabase</strong> — Account authentication and cloud database hosting. The account, budget, and sharing data and usage data described above are stored here. Access is restricted so that only you and users you have explicitly shared with can access the data.</li>
+    <li><strong>OpenAI</strong> (US) — When you agree to and use AI features, it processes the sentence you type and the names of your pockets, categories and wallets. It may keep them for up to 30 days to prevent abuse and does not use them to train models.</li>
+    <li><strong>Expo</strong> (US) — Delivers app updates and may process connection data such as IP address and app version.</li>
 </ul>
-<p>We do not sell your personal data or share it with any third party other than the sub-processor above.</p>
+<p>We do not sell your personal data or share it with any third party other than the sub-processors above.</p>
 
 <h2>5. Data Storage Location</h2>
-<p>Account and budget-related data are stored and processed on servers in the <strong>Seoul, Republic of Korea region</strong>.</p>
+<p>Account and budget-related data and usage data are stored and processed on servers in the <strong>Seoul, Republic of Korea region</strong>. Sentences you type to AI features are processed by OpenAI in the US and are not stored on Purket’s server.</p>
 
 <h2>6. Optional Permissions & On-Device Processing</h2>
 <ul>
@@ -64,6 +83,7 @@
 <ul>
     <li>Locally stored data is removed when you uninstall the App.</li>
     <li>When you delete your account, the account and all budget/sharing data associated with it are removed from the server.</li>
+    <li>Usage data is kept for 12 months. Turning it off in Settings immediately deletes any data not yet sent. To delete data already sent, email us the usage data ID shown in Settings &gt; About.</li>
     <li>Depending on your OS/iCloud backup settings, app data may be backed up by Apple; the developer cannot access your backups.</li>
 </ul>
 

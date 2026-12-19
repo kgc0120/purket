@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Purket 포켓 초대</title>
+<meta property="og:title" content="Purket 포켓 초대">
+<meta property="og:description" content="함께 쓰는 가계부 포켓에 초대받았어요.">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #F2F4F6; color: #1F2328; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+  main { box-sizing: border-box; width: min(100% - 32px, 420px); padding: 28px 24px; background: #fff; border-radius: 16px; }
+  h1 { margin: 0 0 8px; font-size: 22px; line-height: 1.4; }
+  p { margin: 0 0 20px; color: #4B5563; }
+  ol { margin: 0 0 20px; padding-left: 20px; color: #4B5563; }
+  a.button { display: block; box-sizing: border-box; margin-top: 10px; padding: 14px; border: 1px solid #12459F; border-radius: 12px; text-align: center; text-decoration: none; font-weight: 600; color: #12459F; }
+  a.primary { background: #12459F; color: #fff; }
+  small { display: block; margin-top: 20px; color: #6B7280; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <section id="valid" hidden>
+    <h1 data-ko="함께 쓰는 포켓에 초대받았어요" data-en="You’re invited to a shared pocket">함께 쓰는 포켓에 초대받았어요</h1>
+    <ol>
+      <li data-ko="앱이 없다면 먼저 설치하세요." data-en="If you don’t have the app, install it first.">앱이 없다면 먼저 설치하세요.</li>
+      <li data-ko="이 화면으로 돌아와 ‘앱에서 초대 열기’를 누르세요." data-en="Come back here and tap “Open invitation in app”.">이 화면으로 돌아와 ‘앱에서 초대 열기’를 누르세요.</li>
+      <li data-ko="로그인하고 초대를 수락하세요." data-en="Log in and accept the invitation.">로그인하고 초대를 수락하세요.</li>
+    </ol>
+    <a class="button primary" id="open" href="#" data-ko="앱에서 초대 열기" data-en="Open invitation in app">앱에서 초대 열기</a>
+    <a class="button" href="https://apps.apple.com/app/id6751194381" data-ko="App Store에서 설치" data-en="Get it on the App Store">App Store에서 설치</a>
+    <small data-ko="지금은 iPhone과 iPad에서만 쓸 수 있어요." data-en="Currently available on iPhone and iPad only.">지금은 iPhone과 iPad에서만 쓸 수 있어요.</small>
+  </section>
+  <section id="invalid">
+    <h1 data-ko="초대 링크가 올바르지 않아요" data-en="This invitation link isn’t valid">초대 링크가 올바르지 않아요</h1>
+    <p data-ko="받은 링크 전체를 눌렀는지 확인하거나, 초대한 분에게 새 링크를 요청하세요." data-en="Check that you opened the full link, or ask the sender for a new one.">받은 링크 전체를 눌렀는지 확인하거나, 초대한 분에게 새 링크를 요청하세요.</p>
+  </section>
+</main>
+<script>
+  // 토큰은 # 뒤에 있어 서버로 전송되지 않는다. 앱 링크에 다른 값을 끼워 넣지 못하게 형식을 확인한다.
+  function render() {
+    const token = new URLSearchParams(location.hash.slice(1)).get('token') || '';
+    const valid = /^[A-Za-z0-9_-]{10,64}$/.test(token);
+    document.getElementById('valid').hidden = !valid;
+    document.getElementById('invalid').hidden = valid;
+    if (valid) document.getElementById('open').href = 'moneytracker://invite?token=' + token;
+  }
+  if (!navigator.language.toLowerCase().startsWith('ko')) {
+    document.documentElement.lang = 'en';
+    document.title = 'Purket pocket invitation';
+    document.querySelectorAll('[data-en]').forEach((el) => { el.textContent = el.dataset.en; });
+  }
+  addEventListener('hashchange', render);
+  render();
+</script>
+</body>
+</html>
